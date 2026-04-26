@@ -4,6 +4,7 @@ from . import status, db, doctor, import_memory_json, mcp, import_claude_convers
 from . import (
     import_claude_projects,
     import_chatgpt,
+    import_copilot_cli,
     tool,
     project,
     format,
@@ -20,6 +21,7 @@ __all__ = [
     "import_claude_conversations",
     "import_claude_projects",
     "import_chatgpt",
+    "import_copilot_cli",
     "tool",
     "project",
     "format",

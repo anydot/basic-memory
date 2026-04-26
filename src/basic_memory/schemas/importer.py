@@ -33,3 +33,11 @@ class EntityImportResult(ImportResult):
     entities: int = 0
     relations: int = 0
     skipped_entities: int = 0
+
+
+class CopilotCliImportResult(ImportResult):
+    """Result schema for Copilot CLI session imports."""
+
+    sessions: int = 0
+    messages: int = 0
+    skipped_sessions: int = 0

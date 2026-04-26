@@ -22,6 +22,7 @@ if not _version_only_invocation(sys.argv[1:]):
         import_chatgpt,
         import_claude_conversations,
         import_claude_projects,
+        import_copilot_cli,
         import_memory_json,
         mcp,
         project,
